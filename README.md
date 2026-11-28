@@ -1,5 +1,5 @@
 # Ex.06 Complex Problem: Restaurant Website
-## Date:
+## Date: 28-11-2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -860,17 +860,34 @@ body {
 ```
 
 ## OUTPUT:
+
+
 Home page :
+
+
 ![alt text](<Screenshot (29).png>)
 Menu page :
+
+
 ![alt text](<Screenshot (30).png>)
+
+
 Admin : 
+
+
 ![alt text](<Screenshot (31).png>)
+
+
 Contact : 
+
+
 ![alt text](<Screenshot (32).png>)
 ![alt text](<Screenshot (33).png>)
 
-Server side : 
+
+Server side :
+
+
 ![alt text](<Screenshot (34).png>)
 
 
