@@ -866,6 +866,7 @@ Home page :
 <br><br>
 
 ![alt text](<Screenshot (29).png>)
+
 Menu page :
 <br><br>
 
@@ -883,10 +884,8 @@ Contact page:
 
 ![alt text](<Screenshot (32).png>)
 ![alt text](<Screenshot (33).png>)
-
 <br><br>
 Server side :
-
 <br><br>
 ![alt text](<Screenshot (34).png>)
 <br><br>
